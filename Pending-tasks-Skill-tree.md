@@ -5,4 +5,4 @@
 - Look into the hosting of the database
 - Migrate from Rest template, its going to be deprecated
 - APIs for the different entities
-- Authentication - Monday 13th Nov EOD 
+- Authentication - Monday 14th Nov EOD 
