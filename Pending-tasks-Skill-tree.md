@@ -4,4 +4,4 @@
 - Write integration tests - Vikhyat / Prakash
 - Look into the hosting of the database
 - Migrate from Rest template, its going to be deprecated
-- 
+- APIs for the different entities
