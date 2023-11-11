@@ -11,4 +11,4 @@
 
 
 ## Final ETA 
-- Assuming other are relatively new to Java, we can have a tentative date of 30th Nov for the V0 of skill tree backend running
+- Assuming Prakash, Randhir and Bhavika are relatively new to Java, we can have a tentative date of 30th Nov for the V0 of skill tree backend running
