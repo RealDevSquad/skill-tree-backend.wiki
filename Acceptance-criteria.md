@@ -12,6 +12,10 @@
 - View all the votes on an endorsement request
 - View the logs of the skills assigned and endorsements approval.
 
+
+***
+
+
 ## V1 release
 - User profile page.
 - see all the people having a certain skill
