@@ -1,11 +1,11 @@
 ## V0 release
 
-### users
+### Features available to users
 - vouch for the **atomic skill** of users by mentioning the instance where that skill was used
 - search, and filter on the endorsement list 
 - upvote/downvote on an endorsement with a description
 
-### super user
+### Features available to super user
 - see all the skills
 - see all the skills of a person
 - reject/approve a request to assign a certain skill to the user.
