@@ -1,6 +1,7 @@
 ## Work done so far by me:
 - Have written the endpoints for /skills entity
 - Have setup the test container for integration tests
+- Except 4 comments which had huge changes in Auth PR, rest were resolved by me.
 
 ## Tasks related to the Auth PR in progress
 - Currently looking into the exception handling as this is missing in the Auth PR.
