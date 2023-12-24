@@ -9,7 +9,7 @@
 - Auth PR not returning correct response to the user, even if the server is sending 500, the auth PR returns 401 to the user.
 - Passing JWT token to the tests along with the auth PR changes.
 
-## Tasks independent of the auth PR
+## Tasks independent of the auth PR in progress
 - Working on the /user endpoints
 - Helping Ashif with improving of the Skill tree docs
 
