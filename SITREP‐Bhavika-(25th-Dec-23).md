@@ -5,6 +5,6 @@
 - created a comprehensive UML diagram for the Skill-tree database and auth flow
 
 
-In-progress
+## In-progress
 - post-endorsement API dev done - blocked by the absence of auth security checks 
 - 
